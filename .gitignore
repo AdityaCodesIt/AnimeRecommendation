@@ -1,0 +1,15 @@
+# Large files that cannot/should not be uploaded to GitHub
+similarity.pkl
+anime_list.pkl
+anime-dataset-2023.csv
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Python caching and checkpoints
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
